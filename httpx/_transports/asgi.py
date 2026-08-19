@@ -168,7 +168,7 @@ class ASGITransport(AsyncBaseTransport):
 
         try:
             await self.app(scope, receive, send)
-        except Exception:  # noqa: PIE-786
+        except Exception:  # noqa: PIE786
             if self.raise_app_exceptions:
                 raise
 
