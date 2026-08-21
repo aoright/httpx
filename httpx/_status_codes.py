@@ -6,7 +6,7 @@ __all__ = ["codes"]
 
 
 class codes(IntEnum):
-    """HTTP status codes and reason phrases
+    """HTTP status codes and reason phrases.
 
     Status codes from the following RFCs are all observed:
 
